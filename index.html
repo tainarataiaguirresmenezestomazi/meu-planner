@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Meu Planner</h1>
+        <p>Organize suas tarefas e acompanhe seu progresso.</p>
+    </header>
+
+    <main>
+        <section class="resumo">
+            <div>
+                <h3>Total de tarefas</h3>
+                <p id="total">0</p>
+            </div>
+
+            <div>
+                <h3>Concluídas</h3>
+                <p id="concluidas">0</p>
+            </div>
+
+            <div>
+                <h3>Pendentes</h3>
+                <p id="pendentes">0</p>
+            </div>
+        </section>
+
+        <section class="adicionar">
+            <h2>Nova tarefa</h2>
+
+            <input type="text" id="tarefa" placeholder="Digite sua tarefa">
+
+            <select id="categoria">
+                <option value="">Categoria</option>
+                <option value="Estudos">Estudos</option>
+                <option value="Trabalho">Trabalho</option>
+                <option value="Pessoal">Pessoal</option>
+            </select>
+
+            <input type="date" id="data">
+
+            <select id="prioridade">
+                <option value="Baixa">Baixa prioridade</option>
+                <option value="Média">Média prioridade</option>
+                <option value="Alta">Alta prioridade</option>
+            </select>
+
+            <button id="adicionar">Adicionar tarefa</button>
+        </section>
+
+        <section class="lista">
+            <h2>Minhas tarefas</h2>
+            <div id="listaTarefas"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

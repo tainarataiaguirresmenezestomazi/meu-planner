@@ -1,0 +1,148 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Patrick+Hand&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Patrick Hand', cursive;
+    background: #e9dfd2;
+    color: #55483e;
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-family: 'Caveat', cursive;
+    font-size: 48px;
+    color: #795548;
+}
+
+header p {
+    font-size: 19px;
+}
+
+main {
+    max-width: 950px;
+    margin: auto;
+}
+
+.resumo {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.resumo div,
+.adicionar,
+.lista {
+    background-color: #fffdf5;
+    background-image: repeating-linear-gradient(
+        transparent,
+        transparent 31px,
+        #d9e3e8 32px
+    );
+    padding: 20px;
+    border-radius: 4px;
+    flex: 1;
+    margin-bottom: 15px;
+    box-shadow: 2px 3px 8px #00000015;
+}
+
+h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 30px;
+    color: #795548;
+    margin-bottom: 15px;
+}
+
+.resumo div {
+    text-align: center;
+}
+
+.resumo p {
+    font-size: 25px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #d8c9b9;
+    border-radius: 4px;
+    background: #fffdf5;
+    font-family: inherit;
+    font-size: 17px;
+}
+
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    background: #a98270;
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.tarefa {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-bottom: 1px dashed #cbb9a8;
+}
+
+.tarefa-info h3 {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+}
+
+.tarefa-info p {
+    font-size: 15px;
+}
+
+.tarefa.concluida {
+    background: #e9f2e7;
+    color: #64866a;
+    text-decoration: line-through;
+}
+
+.acoes {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.excluir {
+    background: #c87575;
+}
+
+.editar {
+    background: #b49a65;
+}
+
+.concluir {
+    background: #76a889;
+}
+
+@media (max-width: 600px) {
+    .resumo, .tarefa {
+        flex-direction: column;
+    }
+}
+
